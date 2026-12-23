@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>テルーン商事株式会社｜宮城から全国へ、確かな品を。</title>
 <meta name="description" content="テルーン商事株式会社は宮城県名取市の通信販売会社です。化粧品・ヘアカラー・日用品・ベビー用品を楽天市場・Amazon・Qoo10で販売しています。">
-<meta name="theme-color" content="#0f0e0b">
-<meta name="claude:search" content="宮城県名取市の通信販売会社テルーン商事のコーポレートサイト。黒を基調に金色のアクセントを効かせた高級感のあるデザインで、出荷ボード風のパネル、4つの取扱カテゴリー、01〜06の運営体制、3つのショップ、会社概要、電話のお問い合わせを1ページにまとめています。">
+<meta name="theme-color" content="#0b0f17">
+<meta name="claude:search" content="宮城県名取市の通信販売会社テルーン商事のコーポレートサイト。紺色の夜空にオーロラのような淡い光がゆらめく、カジュアルで親しみやすいデザインで、出荷ボード風のパネル、4つの取扱カテゴリー、01〜06の運営体制、3つのショップ、会社概要、電話のお問い合わせを1ページにまとめています。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0f0e0b;--bg2:#161410;--card:#1c1a15;--line:#2e2a22;--ink:#f3ede2;--sub:#a89f8f;--gold:#d9b46a;--gold2:#f0d79c;--red:#c2413a}
+:root{color-scheme:dark;--bg:#0b0f17;--bg2:#ffffff05;--card:#ffffff0b;--line:#ffffff17;--ink:#f3ede2;--sub:#a89f8f;--gold:#d9b46a;--gold2:#f0d79c;--red:#c2413a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -27,13 +27,25 @@ h2{font-family:"Shippori Mincho",serif;font-size:clamp(30px,4.4vw,50px);margin:1
 .btn.g{background:var(--gold);color:#17130b}.btn.g:hover{background:var(--gold2)}
 .btn.o{border:1px solid #ffffff38}.btn.o:hover{background:#ffffff10}
 .btn:focus-visible,a:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 80% at 50% 120%,#0f1a2a 0%,var(--bg) 60%)}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);mix-blend-mode:screen;opacity:.0;animation:drift 26s ease-in-out infinite,glow 13s ease-in-out infinite}
+.aurora i:nth-child(1){width:60vw;height:28vw;left:-10vw;top:4vh;background:linear-gradient(90deg,#3ef0b0,#2bb6e8);animation-delay:0s,-2s}
+.aurora i:nth-child(2){width:50vw;height:24vw;right:-12vw;top:30vh;background:linear-gradient(90deg,#8a6cff,#e36fd2);animation-duration:32s,17s;animation-delay:-8s,-6s}
+.aurora i:nth-child(3){width:46vw;height:22vw;left:18vw;top:62vh;background:linear-gradient(90deg,#4fe3c1,#7fa8ff);animation-duration:38s,15s;animation-delay:-15s,-9s}
+.aurora i:nth-child(4){width:34vw;height:18vw;right:8vw;top:-6vh;background:linear-gradient(90deg,#ffd38a,#ff9bd2);animation-duration:30s,19s;animation-delay:-4s,-12s}
+.aurora::after{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff40 1px,transparent 1.2px),radial-gradient(#ffffff25 1px,transparent 1.2px);background-size:140px 140px,90px 90px;background-position:0 0,45px 70px;opacity:.35}
+@keyframes drift{0%,100%{transform:translate(0,0) rotate(-8deg) scale(1)}33%{transform:translate(6vw,3vh) rotate(4deg) scale(1.15)}66%{transform:translate(-4vw,-2vh) rotate(-2deg) scale(.95)}}
+@keyframes glow{0%,100%{opacity:.10}45%{opacity:.42}60%{opacity:.28}}
+@media(max-width:760px){.aurora i{filter:blur(60px)}.aurora i:nth-child(1){width:120vw;height:50vh}.aurora i:nth-child(2){width:100vw;height:40vh}.aurora i:nth-child(3){width:100vw;height:40vh}.aurora i:nth-child(4){width:80vw;height:30vh}}
+@media (prefers-reduced-motion:reduce){.aurora i{animation:none;opacity:.25}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
 <style>
-header{position:sticky;top:0;z-index:10;background:#0f0e0bd9;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:10;background:#0b0f17b3;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,18px);max-width:none}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo b{display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--gold);color:var(--gold);font:600 14px Inter,sans-serif;letter-spacing:.06em;border-radius:50%}
@@ -59,7 +71,7 @@ nav .btn{min-height:40px;padding:0 18px;margin-left:8px;font-size:14px}
 
 <style>
 .hero{position:relative;overflow:hidden;padding-top:clamp(56px,8vw,112px)}
-.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:70vw;height:70vw;max-width:900px;max-height:900px;background:radial-gradient(closest-side,#d9b46a26,transparent 70%);pointer-events:none}
+
 .hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:center}
 .badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:#ffffff08;font-size:13px;color:#d8d0c2}
 .badge i{width:8px;height:8px;border-radius:50%;background:#5bc58a;box-shadow:0 0 0 4px #5bc58a26}
@@ -84,7 +96,7 @@ nav .btn{min-height:40px;padding:0 18px;margin-left:8px;font-size:14px}
  </div>
 
  <style>
- .panel{background:linear-gradient(180deg,#1f1c16,#16140f);border:1px solid var(--line);border-radius:22px;box-shadow:0 40px 80px -30px #000,inset 0 1px 0 #ffffff0d;overflow:hidden}
+ .panel{background:linear-gradient(180deg,#ffffff14,#ffffff06);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:22px;box-shadow:0 40px 80px -30px #000,inset 0 1px 0 #ffffff0d;overflow:hidden}
  .ph{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line);font:500 12px Inter,sans-serif;color:var(--sub)}
  .ph i{width:10px;height:10px;border-radius:50%;background:#3a352b}
  .ph span{margin-left:8px;letter-spacing:.04em}
@@ -92,7 +104,7 @@ nav .btn{min-height:40px;padding:0 18px;margin-left:8px;font-size:14px}
  .rows{padding:8px 10px}
  .row{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 10px;border-radius:12px}
  .row+.row{border-top:1px solid #ffffff08}
- .row .ic{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:#d9b46a1a;color:var(--gold);font-size:18px}
+ .row .ic{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#ffffff10;color:var(--gold);font-size:18px}
  .row strong{display:block;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .row small{color:var(--sub);font-size:12px}
  .tag{font-size:12px;padding:4px 10px;border-radius:999px;background:#5bc58a1f;color:#7fd8a6;white-space:nowrap}
@@ -125,7 +137,7 @@ nav .btn{min-height:40px;padding:0 18px;margin-left:8px;font-size:14px}
 .about{background:var(--bg2);border-block:1px solid var(--line)}
 .about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
 .vals{display:grid;gap:16px;align-content:start}
-.val{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px}
+.val{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px}
 .val small{font:600 11px Inter,sans-serif;letter-spacing:.2em;color:var(--gold)}
 .val h3{font-family:"Shippori Mincho",serif;font-size:22px;margin:8px 0 8px}
 .val p{margin:0;color:var(--sub);font-size:15px}
@@ -145,10 +157,10 @@ nav .btn{min-height:40px;padding:0 18px;margin-left:8px;font-size:14px}
 
 <style>
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px}
-.cardx{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px 26px;transition:border-color .25s,transform .25s}
+.cardx{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px 26px;transition:border-color .25s,transform .25s}
 .cardx:hover{border-color:#d9b46a66;transform:translateY(-3px)}
 .cardx .n{font:600 12px Inter,sans-serif;letter-spacing:.16em;color:var(--sub)}
-.cardx .gl{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:#d9b46a1a;color:var(--gold);font-size:24px;margin:16px 0 18px}
+.cardx .gl{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#3ef0b026,#8a6cff26);color:var(--gold);font-size:24px;margin:16px 0 18px}
 .cardx h3{font-family:"Shippori Mincho",serif;font-size:22px}
 .cardx .en{display:block;font:500 11px Inter,sans-serif;letter-spacing:.14em;color:var(--gold);margin:4px 0 12px;text-transform:uppercase}
 .cardx ul{margin:0;padding:0;list-style:none;color:var(--sub);font-size:14px}
@@ -167,7 +179,7 @@ nav .btn{min-height:40px;padding:0 18px;margin-left:8px;font-size:14px}
 <style>
 .sys{background:var(--bg2);border-block:1px solid var(--line)}
 .grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:44px}
-.grid6 div{background:var(--bg2);padding:34px 30px}
+.grid6 div{background:#0b0f1780;backdrop-filter:blur(14px);padding:34px 30px}
 .grid6 b{font:600 40px/1 Inter,sans-serif;color:transparent;-webkit-text-stroke:1px var(--gold)}
 .grid6 h3{font-size:19px;margin:20px 0 10px}
 .grid6 p{margin:0;color:var(--sub);font-size:15px}
@@ -183,7 +195,7 @@ nav .btn{min-height:40px;padding:0 18px;margin-left:8px;font-size:14px}
 
 <style>
 .shops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
-.shop{display:flex;flex-direction:column;gap:8px;padding:30px 28px;border-radius:20px;border:1px solid var(--line);background:var(--card);text-decoration:none;transition:border-color .25s,transform .25s}
+.shop{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;flex-direction:column;gap:8px;padding:30px 28px;border-radius:20px;border:1px solid var(--line);background:var(--card);text-decoration:none;transition:border-color .25s,transform .25s}
 .shop:hover{border-color:var(--gold);transform:translateY(-3px)}
 .shop small{font:600 11px Inter,sans-serif;letter-spacing:.18em;color:var(--gold)}
 .shop strong{font-size:21px}
@@ -203,7 +215,7 @@ nav .btn{min-height:40px;padding:0 18px;margin-left:8px;font-size:14px}
 
 <style>
 .band-cta{padding:0 max(5vw,18px) clamp(64px,9vw,128px)}
-.cta-box{position:relative;overflow:hidden;border-radius:28px;padding:clamp(40px,6vw,72px);background:linear-gradient(135deg,#2a2213,#17140e 60%);border:1px solid #d9b46a40;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.cta-box{position:relative;overflow:hidden;border-radius:28px;padding:clamp(40px,6vw,72px);background:linear-gradient(135deg,#3ef0b01f,#8a6cff1f 55%,#e36fd214);backdrop-filter:blur(16px);border:1px solid #ffffff22;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
 .cta-box::after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;border:1px solid #d9b46a30;box-shadow:0 0 0 60px #d9b46a08,0 0 0 120px #d9b46a05}
 .cta-box h2{margin:12px 0 8px;font-size:clamp(26px,3.6vw,40px)}
 .cta-box p{margin:0;color:var(--sub)}
@@ -230,7 +242,7 @@ nav .btn{min-height:40px;padding:0 18px;margin-left:8px;font-size:14px}
 <style>
 .ct{background:var(--bg2);border-top:1px solid var(--line)}
 .ct .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
-.tel{display:block;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px 32px;text-decoration:none}
+.tel{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:block;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px 32px;text-decoration:none}
 .tel small{display:block;color:var(--sub);font-size:13px;margin-bottom:6px}
 .tel b{display:block;font:600 clamp(32px,4.4vw,48px)/1.1 Inter,sans-serif;color:var(--gold2);letter-spacing:.02em}
 .tel span{display:block;margin-top:14px;color:var(--sub);font-size:14px}
