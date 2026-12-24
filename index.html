@@ -310,7 +310,7 @@ R.innerHTML=r;D.innerHTML=d;
 const fl=[['仕入れ','国内正規品を中心に、定番品を安定して仕入れ'],['検品','色番・数量・期限を一点ずつ確認'],['梱包','商品に合ったサイズで丁寧に梱包'],['発送','ヤマト運輸・日本郵便で年中無休で出荷'],['お届け','お手元に届いた後も、最後まで責任を持ってカスタマーサポートいたします']];
 document.getElementById('fl').innerHTML=fl.map((s,i)=>`<div class="st reveal"><div class="dot"><span class="grad">0${i+1}</span></div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 
-const co=[['COMPANY','テルーン商事株式会社'],['ADDRESS','〒981-1233 宮城県名取市小山3丁目10番12号A'],['CEO','UDO RIFU'],['CAPITAL','500万円'],['BUSINESS','化粧品・ヘアカラー・日用品・ベビー用品などのインターネット通信販売'],['CORP. NO.','1370001041988'],['TEL / FAX','022-796-5293 / 022-796-5302'],['MAIL','info@trhq.co.jp'],['HOURS','9:00〜17:00（年中無休）'],['CHANNELS','楽天市場・Amazon'],['CARRIERS','ヤマト運輸株式会社、日本郵便株式会社']];
+const co=[['COMPANY','テルーン商事株式会社'],['ADDRESS','〒981-1233 宮城県名取市小山3丁目10番12号A'],['CEO','UDO RIFU'],['CAPITAL','500万円'],['BUSINESS','化粧品・ヘアカラー・日用品・ベビー用品などのインターネット通信販売'],['CORP. NO.','1370001041988'],['TEL / FAX','022-796-5293 / 022-796-5302'],['MAIL','info@trhq.co.jp'],['HOURS','9:00〜17:00（年中無休）'],['CHANNELS','楽天市場・Amazon'],['CARRIERS','ヤマト運輸株式会社、日本郵便株式会社'],['BANKS','七十七銀行、楽天銀行、PayPay銀行']];
 document.getElementById('spec').innerHTML=co.map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
 
