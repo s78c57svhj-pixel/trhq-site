@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trhq.co.jp/sitemap.xml
