@@ -180,6 +180,24 @@ nav a.on{background:#ffffff14;color:#fff}
 .box p{margin:10px 0 0;font-size:16px}
 @media(max-width:900px){.cards2,.feat,.two{grid-template-columns:1fr}}
 </style>
+<style id="crisp">
+/* 文字をくっきり見せる調整 */
+body{text-rendering:optimizeLegibility;-webkit-text-size-adjust:100%}
+:root{--sub:#bcc4d1}
+.lead,.t p,.st p,.cd p,.ft p,.cc span,.box p,.shop span{color:#c9d0dc}
+.tag,.t small,.cc small,.box small,.spec dt,.crumb{color:#aeb7c6}
+.hero p{color:#dfe4ec}
+@media(max-width:760px){
+ body{font-weight:500}
+ .aurora i{opacity:.22!important;filter:blur(70px)}
+ .glass{background:linear-gradient(160deg,#141a26e6,#0e131de6);backdrop-filter:none;-webkit-backdrop-filter:none}
+ .hero h1 .l1{-webkit-text-stroke:2px #ffffffe6}
+ .lead,.t p,.st p,.cd p,.ft p,.cc span,.box p,.shop span{color:#dbe1ea;font-size:15px}
+ .tag,.t small,.cc small,.box small,.spec dt,.crumb{color:#c3cbd8}
+ .hero p{color:#eef1f5}
+ .aurora::after{opacity:.2}
+}
+</style>
 </head>
 <body>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
