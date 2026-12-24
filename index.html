@@ -40,6 +40,7 @@ h2{font-weight:900;font-size:clamp(34px,5.4vw,72px);line-height:1.12;letter-spac
 @media(max-width:760px){.aurora i{filter:blur(60px)}.aurora i:nth-child(1){width:120vw;height:50vh}.aurora i:nth-child(2){width:100vw;height:40vh}.aurora i:nth-child(3){width:100vw;height:40vh}.aurora i:nth-child(4){width:80vw;height:30vh}}
 @media (prefers-reduced-motion:reduce){.aurora i{animation:none;opacity:.25}}
 
+.more{display:flex;justify-content:center;margin-top:40px}
 </style>
 </head>
 <body>
@@ -59,10 +60,10 @@ nav .cta:hover{background:var(--gold);color:#0b0f17}
 <header class="glass">
  <a class="logo" href="#top"><span class="mk">TR</span>テルーン商事</a>
  <nav>
-  <a class="o" href="#work">事業</a>
+  <a class="o" href="work.html">事業</a>
   <a class="o" href="#flow">フロー</a>
   <a class="o" href="#shops">ショップ</a>
-  <a class="o" href="#company">会社概要</a>
+  <a class="o" href="company.html">会社概要</a>
   <a class="cta" href="#contact">お問い合わせ</a>
  </nav>
 </header>
@@ -96,7 +97,7 @@ nav .cta:hover{background:var(--gold);color:#0b0f17}
   <div class="kicker">Teruun Shoji · Natori, Miyagi</div>
   <h1><span class="l1">「届ける」を</span><span class="l2 grad">もっと美しく。</span></h1>
   <p>化粧品、ヘアカラー、日用品、ベビー用品。<br>毎日のくらしに必要なものを、宮城県名取市から発送しています。</p>
-  <div class="hbtn"><a class="b p" href="#shops">ショップへ →</a><a class="b s" href="#work">私たちの仕事</a></div>
+  <div class="hbtn"><a class="b p" href="#shops">ショップへ →</a><a class="b s" href="work.html">私たちの仕事 →</a></div>
  </div>
  <div class="ring" aria-hidden="true">
   <svg viewBox="0 0 100 100"><defs><path id="cp" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text><textPath href="#cp">TERUUN SHOJI · NATORI · MIYAGI · JAPAN · </textPath></text></svg>
@@ -123,7 +124,10 @@ nav .cta:hover{background:var(--gold);color:#0b0f17}
 .t .big{font:700 clamp(56px,7vw,96px)/1 "Space Grotesk",sans-serif;letter-spacing:-.03em}
 .map{grid-column:span 4;grid-row:span 2;display:flex;flex-direction:column}
 .map svg{flex:1;width:100%;min-height:260px;margin-top:10px}
-.cat{grid-column:span 2}
+.cat{grid-column:span 2;display:block;text-decoration:none;cursor:pointer}
+.cat .go{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;color:#dfe4ec;opacity:.55;transition:opacity .3s,transform .3s}
+.cat:hover .go{opacity:1;transform:translateX(4px)}
+.cat:hover{border-color:#7fb8ff66}
 .cat .n{position:absolute;right:22px;top:20px;font:700 14px "Space Grotesk",sans-serif;color:#ffffff40}
 .cat .ic{font-size:26px}
 .stat{grid-column:span 2;display:flex;flex-direction:column;justify-content:space-between}
@@ -158,6 +162,7 @@ nav .cta:hover{background:var(--gold);color:#0b0f17}
   <div class="t glass stat reveal"><small>Open every day</small><div><span class="big grad">365</span><p>日、年中無休で出荷に対応</p></div></div>
   <div class="t glass stat wide reveal"><div><small>Marketplaces</small><p style="margin-top:8px">楽天市場とAmazonに「TRショップ」を出店しています。</p></div><span class="big grad">2</span><div class="mk2"><a href="#shops">Rakuten</a><a href="#shops">Amazon</a></div></div>
  </div>
+ <div class="more reveal"><a class="b s" href="work.html">事業について詳しく見る →</a></div>
 </div></section>
 
 <style>
@@ -211,7 +216,7 @@ nav .cta:hover{background:var(--gold);color:#0b0f17}
 </style>
 <section class="band co" id="company"><div class="in">
  <div><span class="tag reveal"><b></b>Company</span><h2 class="reveal">会社概要</h2><p class="lead reveal">宮城県名取市を拠点に、インターネット通信販売を営んでいます。</p></div>
- <dl class="spec glass reveal" id="spec"></dl>
+ <div><dl class="spec glass reveal" id="spec"></dl><div class="more reveal" style="justify-content:flex-start"><a class="b s" href="company.html">会社情報・アクセス →</a></div></div>
 </div></section>
 
 <style>
@@ -260,7 +265,7 @@ const row=words.map((w,i)=>i%2?`<em>${w}</em>`:`${w}`).join('</span><span>');
 document.getElementById('mq').innerHTML=(`<span>${row}</span>`).repeat(2);
 
 const cats=[['01','✿','化粧品','化粧水・美容液・下地・ファンデーション'],['02','✦','ヘアカラー','白髪用ヘアカラー、色番違い・まとめ買い'],['03','◇','日用品','美容小物、ノートなど文具のまとめ買い'],['04','♡','ベビー用品','粉ミルク・キューブタイプのミルク']];
-document.getElementById('cats').innerHTML=cats.map(c=>`<div class="t glass cat reveal"><span class="n">${c[0]}</span><span class="ic grad">${c[1]}</span><h3>${c[2]}</h3><p>${c[3]}</p></div>`).join('');
+document.getElementById('cats').innerHTML=cats.map(c=>`<a class="t glass cat reveal" href="work.html#c${c[0]}"><span class="n">${c[0]}</span><span class="ic grad">${c[1]}</span><h3>${c[2]}</h3><p>${c[3]}</p><span class="go">詳しく見る →</span></a>`).join('');
 
 /* 名取からの配送ライン（経度・緯度をもとにした配置） */
 const P=(lon,lat)=>[Math.round((lon-103.5)*15.2),Math.round((44.6-lat)*11.6)];
