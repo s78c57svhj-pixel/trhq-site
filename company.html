@@ -151,6 +151,10 @@ footer{padding:40px max(5vw,18px) 28px;border-top:1px solid var(--line);overflow
 <style>
 nav a.on{background:#ffffff14;color:#fff}
 .ph{padding:clamp(150px,18vw,220px) max(5vw,18px) clamp(40px,6vw,70px)}
+.ph .in{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:end;column-gap:clamp(32px,6vw,96px)}
+.ph .crumb{grid-column:1/-1}
+.ph .lead{margin:0 0 .6em;justify-self:end;max-width:30em}
+@media(max-width:860px){.ph .in{grid-template-columns:1fr}.ph .lead{justify-self:start;margin-top:22px}}
 .ph h1{font-weight:900;font-size:clamp(44px,8vw,120px);line-height:1.05;margin:18px 0 0;letter-spacing:-.02em}
 .crumb{font:500 12px "Space Grotesk",sans-serif;letter-spacing:.2em;color:var(--sub)}
 .crumb a{text-decoration:none}.crumb a:hover{color:#fff}
